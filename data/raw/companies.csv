@@ -1,0 +1,13 @@
+company_id,name,sector,min_cgpa_requirement,max_package_lpa
+1,TCS,IT Services,3.5,8.0
+2,Infosys,IT Services,3.6,9.0
+3,Wipro,IT Services,3.5,8.5
+4,Google,Product,10.0,45.0
+5,Microsoft,Product,9.5,42.0
+6,Amazon,Product/E-commerce,8.0,35.0
+7,Deloitte,Consulting,5.0,12.0
+8,Accenture,Consulting,4.0,9.5
+9,Flipkart,E-commerce,7.0,24.0
+10,Zoho,Product,6.0,15.0
+11,Cognizant,IT Services,3.5,8.0
+12,Goldman Sachs,Finance,8.5,30.0
